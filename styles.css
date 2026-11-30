@@ -611,3 +611,6 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.1; letter-spacing: -0.
 .lead-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .lead-list li { position: relative; padding-left: 30px; }
 .lead-list li::before { content: "→"; position: absolute; left: 0; top: 0; color: var(--red); font-weight: 700; }
+.hero { padding-top: clamp(24px, 4vw, 44px); padding-bottom: clamp(32px, 5vw, 64px); }
+.hero h1 { margin-bottom: 18px; }
+.hero .lead { margin-bottom: 26px; }
