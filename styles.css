@@ -614,3 +614,18 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.1; letter-spacing: -0.
 .hero { padding-top: clamp(24px, 4vw, 44px); padding-bottom: clamp(32px, 5vw, 64px); }
 .hero h1 { margin-bottom: 18px; }
 .hero .lead { margin-bottom: 26px; }
+
+/* 5 experience cards: center the last row */
+@media (min-width: 901px) {
+  .exp-grid { grid-template-columns: repeat(6, 1fr); }
+  .exp-grid > .exp-card { grid-column: span 2; }
+  .exp-grid > .exp-card:nth-child(4) { grid-column: 2 / span 2; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .exp-grid { grid-template-columns: repeat(4, 1fr); }
+  .exp-grid > .exp-card { grid-column: span 2; }
+  .exp-grid > .exp-card:nth-child(5) { grid-column: 2 / span 2; }
+}
+
+.modal .modal-path { margin: -4px 0 16px; font-size: .9rem; font-weight: 600; color: var(--red); }
+.modal .modal-path span { margin: 0 4px; opacity: .7; }
