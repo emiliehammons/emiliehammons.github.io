@@ -605,8 +605,8 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.1; letter-spacing: -0.
 .hero { grid-template-columns: 1.75fr 0.8fr; gap: clamp(32px, 4vw, 56px); }
 @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
 .hero h1 .accent { display: inline-block; text-wrap: balance; }
-.nav-cta-alt { background: var(--red); }
-.nav-cta-alt:hover { background: var(--dark-red); }
+.nav-cta-alt { background: var(--dark-red); }
+.nav-cta-alt:hover { background: var(--red); }
 #resume-pdf { max-width: 760px; }
 .lead-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .lead-list li { position: relative; padding-left: 30px; }
@@ -629,3 +629,16 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.1; letter-spacing: -0.
 
 .modal .modal-path { margin: -4px 0 16px; font-size: .9rem; font-weight: 600; color: var(--red); }
 .modal .modal-path span { margin: 0 4px; opacity: .7; }
+
+/* Case 3: smaller calendar card, insights closer */
+.planner-side { gap: 16px; }
+.planner-card { max-width: 270px; padding: 16px; gap: 6px; border-radius: 18px; }
+.planner-card-dots { gap: 5px; margin-bottom: 4px; }
+.planner-card-dots i { border-radius: 5px; }
+.planner-card strong { font-size: 1.1rem; }
+.planner-card-sub { font-size: .85rem; }
+.planner-side .campaign-cta { padding: 13px 28px; font-size: 1rem; }
+.insights-action { margin-top: 24px; }
+
+/* Contact: button only */
+.contact { padding: clamp(48px, 6vw, 72px) 24px; }
